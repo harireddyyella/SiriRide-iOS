@@ -2,7 +2,7 @@
 
 Download **SiriRide-iOS.zip** in this repository and unzip it. Open SiriRide.xcodeproj in Xcode 27.3, add your Apple Account in Xcode Settings, then select the SiriRide target → Signing & Capabilities → Team. Choose your Personal Team and change the bundle ID if unavailable. Connect and trust the iPhone, enable Developer Mode, select the phone and press Command-R.
 
-Requires iOS 26 or later. Version 1.1 build 2 compiled unsigned for arm64 using the iOS 27.3 SDK. Device testing and signing are pending.
+Requires iOS 26 or later. Version 1.1 build 3 compiled unsigned for arm64 using the iOS 27.3 SDK. Device testing and signing are pending.
 
 ## Live sharing
 
@@ -26,4 +26,4 @@ Start a session. Type or dictate a question, enable Auto-ask and scroll to reply
 
 For gestures outside the app, use Settings → Accessibility → Voice Control. Say “Show numbers”, “Tap 5” or “Swipe up”. [Record a custom gesture](https://support.apple.com/en-az/118275) for a repeatable sequence. Siri Ride cannot inject system taps or swipes and does not connect to Skydive.
 
-Artwork adapted from [Joyride](https://github.com/fundotinc/joyride). MIT license included in App/LICENSE.txt.
+In-app mascot adapted from [Joyride](https://github.com/fundotinc/joyride). MIT license included in App/LICENSE.txt.
