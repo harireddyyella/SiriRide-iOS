@@ -1,8 +1,18 @@
-# Siri Ride 2.0 for iPhone and Mac
+# Siri Ride 2.1 for iPhone and Mac
 
 Download **SiriRide-iOS.zip** in this repository and unzip it. Open SiriRide.xcodeproj in Xcode 27.3, add your Apple Account in Xcode Settings, then select the SiriRide target → Signing & Capabilities → Team. Choose your Personal Team and change the bundle ID if unavailable. Connect and trust the iPhone, enable Developer Mode, select the phone and press Command-R.
 
-Requires iOS 26 or later. Version 2.0 build 4 compiled unsigned for arm64 using the iOS 27.3 SDK. Device testing and signing are pending.
+Requires iOS 26 or later. Version 2.1 build 5 compiled unsigned for arm64 using the iOS 27.3 SDK. Device testing and signing are pending.
+
+## Voice input
+
+Tap Start → Talk. Allow Microphone and Speech Recognition when prompted. Wait for Listening, ask one question and pause for about two seconds or tap Finish. Cancel discards speech. Apple may process speech remotely when on-device recognition is unsupported. Joy speaks replies by default. Use the speaker button to mute them. For general answers, enable Apple Intelligence on a supported device and try English first. Telugu recognition depends on device and language availability. There is no always-on microphone.
+
+To test without Apple Intelligence, tap the globe → Talk and say “Search Hyderabad weather”. Browser searches go to Google. Commands run after a pause. Browser speech output can be enabled in the question mark menu. Voice capture and playback still need testing on an iPhone.
+
+## Sharing
+
+The ZIP contains source code. Each friend needs to choose their own Apple Account in Xcode, select their Personal Team and change the bundle ID to one unique to them. Never share signing keys, passwords or provisioning profiles.
 
 ## iPhone browser
 
