@@ -1,8 +1,38 @@
-# Siri Ride 1.1 for iPhone
+# Siri Ride 2.0 for iPhone and Mac
 
 Download **SiriRide-iOS.zip** in this repository and unzip it. Open SiriRide.xcodeproj in Xcode 27.3, add your Apple Account in Xcode Settings, then select the SiriRide target → Signing & Capabilities → Team. Choose your Personal Team and change the bundle ID if unavailable. Connect and trust the iPhone, enable Developer Mode, select the phone and press Command-R.
 
-Requires iOS 26 or later. Version 1.1 build 3 compiled unsigned for arm64 using the iOS 27.3 SDK. Device testing and signing are pending.
+Requires iOS 26 or later. Version 2.0 build 4 compiled unsigned for arm64 using the iOS 27.3 SDK. Device testing and signing are pending.
+
+## iPhone browser
+
+Tap the globe or say “Siri, browse with Siri Ride.” Dictate with the keyboard microphone or type a command, then press the arrow. Dictation availability depends on the keyboard and language. There is no always-on microphone.
+
+| Goal | Example |
+| --- | --- |
+| Open an HTTPS page | Open example.org |
+| Google search | Search Hyderabad weather |
+| Navigate | Swipe up, Scroll up, Go to top, Back |
+| Find text | Find contact |
+| Open a unique link after confirmation | Tap More information |
+| Listen | Read screen |
+| On-device help | Summarize, or enter a question |
+| Telugu commands | వెతుకు హైదరాబాద్, కిందకు, పైకి, చదువు, వెనక్కి, ఆపు |
+
+The question mark menu offers auto-reading after page loads and scroll commands. Stop cancels speech and disables auto-reading. Done closes the temporary browser. Websites and Google receive normal requests. Apple Intelligence answers from the first 3,200 characters of page text, which may omit parts of the page. It cannot access other apps or click arbitrary controls. Verify links and generated answers yourself.
+
+## Mac companion for Apple silicon
+
+Requires macOS 26 or later and Xcode for a local build. In Terminal, type `zsh ` with a trailing space, drag Mac/Build.command into Terminal and press Return. Open Siri Ride Mac.app in the Mac folder. This script builds from Swift source and signs locally. A prebuilt copy may be blocked by Gatekeeper because it is not notarized. Use the local build if needed.
+
+1. Click Open iPhone Mirroring. Complete [Apple’s setup](https://support.apple.com/en-in/120421) with the nearby locked iPhone and the same Apple Account. Use the Mac trackpad to click or swipe.
+2. Enter a goal such as “How do I find my battery usage?” Hide sensitive content before reading. Read once uses ScreenCaptureKit to capture only the visible iPhone Mirroring window. Approve the macOS screen recording prompt if you want to use this feature. Images are processed locally without saving. Watch for 1 min requests a fresh sample every five seconds when idle and updates guidance when text changes. Stop and clear ends sampling. The watch ends automatically after one minute. Close the companion to stop. End Mirroring separately.
+3. Protected content may be blank or unavailable. Local AI suggestions require Apple Intelligence. Inspect Recognized text to check what was visible. No screen data is passed to ChatGPT by the companion.
+4. Copy prompt and open ChatGPT replaces your clipboard with the typed goal and guidance instructions. Select [Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) if available and paste it yourself. There is no direct Skydive API link. Its ability to see or operate the mirrored window is unverified. If unavailable, use manual mirroring.
+
+## Verification
+
+The iOS generic device build and Mac arm64 build compiled. The Mac app passed local signature verification. No iPhone pairing, screen capture, Siri invocation or autonomous control was verified. To run the command checks from the project folder, run `swiftc App/Commands.swift Tests/main.swift -o /tmp/RideCommandTests && /tmp/RideCommandTests`.
 
 ## Live sharing
 
